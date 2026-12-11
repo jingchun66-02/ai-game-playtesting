@@ -1,0 +1,13 @@
+diff --git a/index.html b/index.html
+index 45aca92..f1b6263 100644
+--- a/index.html
++++ b/index.html
+@@ -88,7 +88,7 @@
+     </div>
+ 
+     <p class="game-explanation">
+-      <strong class="important">How to play:</strong> Use your <strong>arrow keys</strong> or <strong>swipe the board</strong> to move the tiles. When two tiles with the same number touch, they <strong>merge into one!</strong>
++      <strong class="important">How to play:</strong> Press an <strong>arrow key</strong> or <strong>swipe the board</strong> to slide all tiles in that direction. When two tiles with the same number slide together, they merge into one tile with their sum. For example, two 2 tiles merge into a 4. Keep merging tiles to reach 2048.
+     </p>
+     <hr>
+     <p>

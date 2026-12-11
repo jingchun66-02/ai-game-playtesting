@@ -1,0 +1,45 @@
+{
+  "baseUrl": "http://127.0.0.1:8765",
+  "builds": [
+    {
+      "id": "d9r4nc",
+      "game": "Gem Match",
+      "entryPath": "/gem-match/original/index.html"
+    },
+    {
+      "id": "f8x3qm",
+      "game": "Retroban",
+      "entryPath": "/retroban/original/index.html"
+    },
+    {
+      "id": "k4w8hx",
+      "game": "Water Sort",
+      "entryPath": "/water-sort/modified/water-sort/index.html"
+    },
+    {
+      "id": "m9v5qd",
+      "game": "2048",
+      "entryPath": "/2048/modified/index.html"
+    },
+    {
+      "id": "q7m2v9",
+      "game": "Water Sort",
+      "entryPath": "/water-sort/original/water-sort/index.html"
+    },
+    {
+      "id": "r3z8bk",
+      "game": "2048",
+      "entryPath": "/2048/original/index.html"
+    },
+    {
+      "id": "u2c7vz",
+      "game": "Retroban",
+      "entryPath": "/retroban/modified/index.html"
+    },
+    {
+      "id": "y6p2jt",
+      "game": "Gem Match",
+      "entryPath": "/gem-match/modified/index.html"
+    }
+  ]
+}

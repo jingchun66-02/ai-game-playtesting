@@ -1,0 +1,32 @@
+{
+  "Water Sort": {
+    "repository": "https://github.com/mashukui/web-games",
+    "assignmentPlayUrl": "https://mashukui.github.io/web-games/water-sort/",
+    "ref": "refs/heads/main",
+    "commit": "b718ed3c2b92aea243023a7cd07668481584027f",
+    "archivePaths": ["water-sort", "i18n.js", "analytics.js", "LICENSE"],
+    "patch": "patches/water-sort.patch"
+  },
+  "Gem Match": {
+    "repository": "https://github.com/gamelabz/html5-game-match-3",
+    "assignmentPlayUrl": "https://gamelabz.github.io/html5-game-match-3/",
+    "ref": "refs/heads/main",
+    "commit": "54013e77223fa7a2f426a1c08253382899630f0d",
+    "archivePaths": ["LICENSE", "README.md", "README_fa.md", "assets", "game.js", "index.html", "package.json", "style.css"],
+    "patch": "patches/gem-match.patch"
+  },
+  "2048": {
+    "repository": "https://github.com/Hanazar-Games/2048-Original",
+    "assignmentSourceUrl": "https://github.com/Hanazar-Games/2048-Original/tree/d5623620faa81a7f11dc92fa1dca235a64e96063",
+    "assignmentPlayUrl": "https://hanazar-games.github.io/2048-Original/",
+    "commit": "d5623620faa81a7f11dc92fa1dca235a64e96063",
+    "patch": "patches/2048.patch"
+  },
+  "Retroban": {
+    "repository": "https://github.com/607011/Retroban",
+    "assignmentPlayUrl": "https://607011.github.io/Retroban/",
+    "ref": "refs/heads/main",
+    "commit": "4769498c5a939304983255149391743d5e8b68db",
+    "patch": "patches/retroban.patch"
+  }
+}

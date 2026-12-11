@@ -1,0 +1,14 @@
+diff --git a/js/game.js b/js/game.js
+index ff238b1..d38f44f 100644
+--- a/js/game.js
++++ b/js/game.js
+@@ -576,6 +576,9 @@
+ .tile.goal {
+     background-position: calc(-1 * var(--cell-size)) 0;
+ }
++.tile.goal:not(.crate, .player) {
++    filter: brightness(2);
++}
+ .tile.crate {
+     background-position: calc(-1 * var(--cell-size)) calc(-1 * var(--cell-size));
+ }

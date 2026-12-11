@@ -1,0 +1,41 @@
+Game,Version,Trial,Trial ID,Engagement,Functionality,Willingness to Continue
+Water Sort,Original,Trial 1,evaluator-q7m2v9-01,4,5,3
+Water Sort,Original,Trial 2,evaluator-q7m2v9-02,6,7,5
+Water Sort,Original,Trial 3,evaluator-q7m2v9-03,4,5,4
+Water Sort,Original,Trial 4,evaluator-q7m2v9-04,6,7,6
+Water Sort,Original,Trial 5,evaluator-q7m2v9-05,5,6,4
+Water Sort,Modified,Trial 1,evaluator-k4w8hx-01,6,7,6
+Water Sort,Modified,Trial 2,evaluator-k4w8hx-02,6,7,5
+Water Sort,Modified,Trial 3,evaluator-k4w8hx-03,6,7,6
+Water Sort,Modified,Trial 4,evaluator-k4w8hx-04,4,3,3
+Water Sort,Modified,Trial 5,evaluator-k4w8hx-05,6,6,5
+Gem Match,Original,Trial 1,evaluator-d9r4nc-01,6,5,6
+Gem Match,Original,Trial 2,evaluator-d9r4nc-02,5,4,4
+Gem Match,Original,Trial 3,evaluator-d9r4nc-03,4,5,4
+Gem Match,Original,Trial 4,evaluator-d9r4nc-04,5,4,4
+Gem Match,Original,Trial 5,evaluator-d9r4nc-05,4,3,2
+Gem Match,Modified,Trial 1,evaluator-y6p2jt-01,4,5,3
+Gem Match,Modified,Trial 2,evaluator-y6p2jt-02,4,5,3
+Gem Match,Modified,Trial 3,evaluator-y6p2jt-03,4,7,5
+Gem Match,Modified,Trial 4,evaluator-y6p2jt-04,6,6,5
+Gem Match,Modified,Trial 5,evaluator-y6p2jt-05,6,7,6
+2048,Original,Trial 1,evaluator-r3z8bk-01,5,8,6
+2048,Original,Trial 2,evaluator-r3z8bk-02,6,8,5
+2048,Original,Trial 3,evaluator-r3z8bk-03,6,7,5
+2048,Original,Trial 4,evaluator-r3z8bk-04,7,8,6
+2048,Original,Trial 5,evaluator-r3z8bk-05,5,7,4
+2048,Modified,Trial 1,evaluator-m9v5qd-01,6,7,5
+2048,Modified,Trial 2,evaluator-m9v5qd-02,6,8,5
+2048,Modified,Trial 3,evaluator-m9v5qd-03,6,9,5
+2048,Modified,Trial 4,evaluator-m9v5qd-04,5,7,4
+2048,Modified,Trial 5,evaluator-m9v5qd-05,6,7,5
+Retroban,Original,Trial 1,evaluator-f8x3qm-01,5,3,3
+Retroban,Original,Trial 2,evaluator-f8x3qm-02,6,5,5
+Retroban,Original,Trial 3,evaluator-f8x3qm-03,5,6,4
+Retroban,Original,Trial 4,evaluator-f8x3qm-04,6,6,5
+Retroban,Original,Trial 5,evaluator-f8x3qm-05,7,8,7
+Retroban,Modified,Trial 1,evaluator-u2c7vz-01,6,7,5
+Retroban,Modified,Trial 2,evaluator-u2c7vz-02,5,6,4
+Retroban,Modified,Trial 3,evaluator-u2c7vz-03,6,7,5
+Retroban,Modified,Trial 4,evaluator-u2c7vz-04,5,6,4
+Retroban,Modified,Trial 5,evaluator-u2c7vz-05,4,5,4

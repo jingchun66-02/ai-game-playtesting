@@ -1,0 +1,365 @@
+{
+  "model": "gpt-5.4-mini-2026-03-17",
+  "trials": [
+    {
+      "id": "evaluator-d9r4nc-05",
+      "game": "Gem Match",
+      "build_id": "d9r4nc",
+      "seed": 2864479951,
+      "action_cap": 120,
+      "trial": 5,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-k4w8hx-01",
+      "game": "Water Sort",
+      "build_id": "k4w8hx",
+      "seed": 4209096205,
+      "action_cap": 35,
+      "trial": 1,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-k4w8hx-05",
+      "game": "Water Sort",
+      "build_id": "k4w8hx",
+      "seed": 2492274104,
+      "action_cap": 35,
+      "trial": 5,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-m9v5qd-02",
+      "game": "2048",
+      "build_id": "m9v5qd",
+      "seed": 3374403258,
+      "action_cap": 32,
+      "trial": 2,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-r3z8bk-03",
+      "game": "2048",
+      "build_id": "r3z8bk",
+      "seed": 2772439955,
+      "action_cap": 32,
+      "trial": 3,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-y6p2jt-02",
+      "game": "Gem Match",
+      "build_id": "y6p2jt",
+      "seed": 1402865667,
+      "action_cap": 120,
+      "trial": 2,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-m9v5qd-04",
+      "game": "2048",
+      "build_id": "m9v5qd",
+      "seed": 1717534098,
+      "action_cap": 32,
+      "trial": 4,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-k4w8hx-02",
+      "game": "Water Sort",
+      "build_id": "k4w8hx",
+      "seed": 1942535858,
+      "action_cap": 35,
+      "trial": 2,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-f8x3qm-04",
+      "game": "Retroban",
+      "build_id": "f8x3qm",
+      "seed": 2157377975,
+      "action_cap": 45,
+      "trial": 4,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-q7m2v9-04",
+      "game": "Water Sort",
+      "build_id": "q7m2v9",
+      "seed": 3563983436,
+      "action_cap": 35,
+      "trial": 4,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-d9r4nc-02",
+      "game": "Gem Match",
+      "build_id": "d9r4nc",
+      "seed": 1402865667,
+      "action_cap": 120,
+      "trial": 2,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-r3z8bk-02",
+      "game": "2048",
+      "build_id": "r3z8bk",
+      "seed": 3374403258,
+      "action_cap": 32,
+      "trial": 2,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-m9v5qd-03",
+      "game": "2048",
+      "build_id": "m9v5qd",
+      "seed": 2772439955,
+      "action_cap": 32,
+      "trial": 3,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-u2c7vz-03",
+      "game": "Retroban",
+      "build_id": "u2c7vz",
+      "seed": 2957401881,
+      "action_cap": 45,
+      "trial": 3,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-r3z8bk-05",
+      "game": "2048",
+      "build_id": "r3z8bk",
+      "seed": 1895292672,
+      "action_cap": 32,
+      "trial": 5,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-f8x3qm-02",
+      "game": "Retroban",
+      "build_id": "f8x3qm",
+      "seed": 1461762604,
+      "action_cap": 45,
+      "trial": 2,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-u2c7vz-05",
+      "game": "Retroban",
+      "build_id": "u2c7vz",
+      "seed": 1664856773,
+      "action_cap": 45,
+      "trial": 5,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-u2c7vz-02",
+      "game": "Retroban",
+      "build_id": "u2c7vz",
+      "seed": 1461762604,
+      "action_cap": 45,
+      "trial": 2,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-y6p2jt-04",
+      "game": "Gem Match",
+      "build_id": "y6p2jt",
+      "seed": 2961760197,
+      "action_cap": 120,
+      "trial": 4,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-u2c7vz-04",
+      "game": "Retroban",
+      "build_id": "u2c7vz",
+      "seed": 2157377975,
+      "action_cap": 45,
+      "trial": 4,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-f8x3qm-03",
+      "game": "Retroban",
+      "build_id": "f8x3qm",
+      "seed": 2957401881,
+      "action_cap": 45,
+      "trial": 3,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-r3z8bk-04",
+      "game": "2048",
+      "build_id": "r3z8bk",
+      "seed": 1717534098,
+      "action_cap": 32,
+      "trial": 4,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-m9v5qd-01",
+      "game": "2048",
+      "build_id": "m9v5qd",
+      "seed": 2105465276,
+      "action_cap": 32,
+      "trial": 1,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-q7m2v9-03",
+      "game": "Water Sort",
+      "build_id": "q7m2v9",
+      "seed": 2622821229,
+      "action_cap": 35,
+      "trial": 3,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-q7m2v9-02",
+      "game": "Water Sort",
+      "build_id": "q7m2v9",
+      "seed": 1942535858,
+      "action_cap": 35,
+      "trial": 2,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-f8x3qm-01",
+      "game": "Retroban",
+      "build_id": "f8x3qm",
+      "seed": 1751130533,
+      "action_cap": 45,
+      "trial": 1,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-q7m2v9-05",
+      "game": "Water Sort",
+      "build_id": "q7m2v9",
+      "seed": 2492274104,
+      "action_cap": 35,
+      "trial": 5,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-y6p2jt-05",
+      "game": "Gem Match",
+      "build_id": "y6p2jt",
+      "seed": 2864479951,
+      "action_cap": 120,
+      "trial": 5,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-f8x3qm-05",
+      "game": "Retroban",
+      "build_id": "f8x3qm",
+      "seed": 1664856773,
+      "action_cap": 45,
+      "trial": 5,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-y6p2jt-03",
+      "game": "Gem Match",
+      "build_id": "y6p2jt",
+      "seed": 4184677120,
+      "action_cap": 120,
+      "trial": 3,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-r3z8bk-01",
+      "game": "2048",
+      "build_id": "r3z8bk",
+      "seed": 2105465276,
+      "action_cap": 32,
+      "trial": 1,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-q7m2v9-01",
+      "game": "Water Sort",
+      "build_id": "q7m2v9",
+      "seed": 4209096205,
+      "action_cap": 35,
+      "trial": 1,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-d9r4nc-03",
+      "game": "Gem Match",
+      "build_id": "d9r4nc",
+      "seed": 4184677120,
+      "action_cap": 120,
+      "trial": 3,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-k4w8hx-03",
+      "game": "Water Sort",
+      "build_id": "k4w8hx",
+      "seed": 2622821229,
+      "action_cap": 35,
+      "trial": 3,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-d9r4nc-04",
+      "game": "Gem Match",
+      "build_id": "d9r4nc",
+      "seed": 2961760197,
+      "action_cap": 120,
+      "trial": 4,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-u2c7vz-01",
+      "game": "Retroban",
+      "build_id": "u2c7vz",
+      "seed": 1751130533,
+      "action_cap": 45,
+      "trial": 1,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-y6p2jt-01",
+      "game": "Gem Match",
+      "build_id": "y6p2jt",
+      "seed": 1058043897,
+      "action_cap": 120,
+      "trial": 1,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-d9r4nc-01",
+      "game": "Gem Match",
+      "build_id": "d9r4nc",
+      "seed": 1058043897,
+      "action_cap": 120,
+      "trial": 1,
+      "version": "original"
+    },
+    {
+      "id": "evaluator-m9v5qd-05",
+      "game": "2048",
+      "build_id": "m9v5qd",
+      "seed": 1895292672,
+      "action_cap": 32,
+      "trial": 5,
+      "version": "modified"
+    },
+    {
+      "id": "evaluator-k4w8hx-04",
+      "game": "Water Sort",
+      "build_id": "k4w8hx",
+      "seed": 3563983436,
+      "action_cap": 35,
+      "trial": 4,
+      "version": "modified"
+    }
+  ]
+}

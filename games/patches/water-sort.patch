@@ -1,0 +1,16 @@
+diff --git a/water-sort/index.html b/water-sort/index.html
+index cb9508a..bed539a 100644
+--- a/water-sort/index.html
++++ b/water-sort/index.html
+@@ -58,7 +58,10 @@
+     cursor: pointer;
+     transition: transform .16s cubic-bezier(.3,.75,.4,1), border-color .16s;
+   }
+-  .tube.sel { transform: translateY(-10px); border-color: rgba(255,255,255,.6); }
++  .tube.sel {
++    transform: translateY(-10px); border-color: rgba(255,255,255,.6);
++    outline: 3px solid #ffea5c; outline-offset: -1px;
++  }
+   .tube.done { border-color: rgba(120,235,160,.75); box-shadow: 0 0 0 2px rgba(120,235,160,.22); }
+   .tube.nope { animation: nope .3s ease; }
+   @keyframes nope { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-5px)} 75%{transform:translateX(5px)} }
