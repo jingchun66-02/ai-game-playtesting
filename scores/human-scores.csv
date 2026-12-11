@@ -1,0 +1,49 @@
+﻿Game,Participant ID,Version,Play order,First version,Engagement,Functionality,Willingness to continue
+2048,P01,Original,1,Original,4,6,3
+2048,P01,Modified,2,Original,3,5,2
+2048,P02,Modified,1,Modified,7,8,6
+2048,P02,Original,2,Modified,3,8,3
+2048,P03,Original,1,Original,7,8,7
+2048,P03,Modified,2,Original,6,7,4
+2048,P04,Modified,1,Modified,7,8,6
+2048,P04,Original,2,Modified,5,9,4
+2048,P05,Modified,1,Modified,6,8,5
+2048,P05,Original,2,Modified,6,8,5
+2048,P06,Original,1,Original,7,8,6
+2048,P06,Modified,2,Original,6,7,4
+Gem Match,P01,Modified,1,Modified,5,6,4
+Gem Match,P01,Original,2,Modified,5,6,4
+Gem Match,P02,Original,1,Original,4,5,3
+Gem Match,P02,Modified,2,Original,6,4,5
+Gem Match,P03,Original,1,Original,6,6,6
+Gem Match,P03,Modified,2,Original,4,6,4
+Gem Match,P04,Modified,1,Modified,7,8,7
+Gem Match,P04,Original,2,Modified,7,6,7
+Gem Match,P05,Modified,1,Modified,5,6,4
+Gem Match,P05,Original,2,Modified,5,6,4
+Gem Match,P06,Original,1,Original,6,5,5
+Gem Match,P06,Modified,2,Original,7,8,7
+Retroban,P01,Modified,1,Modified,5,4,4
+Retroban,P01,Original,2,Modified,4,3,2
+Retroban,P02,Modified,1,Modified,5,4,4
+Retroban,P02,Original,2,Modified,4,2,2
+Retroban,P03,Original,1,Original,6,5,5
+Retroban,P03,Modified,2,Original,6,6,5
+Retroban,P04,Modified,1,Modified,7,8,7
+Retroban,P04,Original,2,Modified,5,8,4
+Retroban,P05,Original,1,Original,6,7,6
+Retroban,P05,Modified,2,Original,6,8,6
+Retroban,P06,Original,1,Original,5,6,4
+Retroban,P06,Modified,2,Original,6,5,4
+Water Sort,P01,Modified,1,Modified,5,4,4
+Water Sort,P01,Original,2,Modified,4,3,3
+Water Sort,P02,Original,1,Original,6,6,5
+Water Sort,P02,Modified,2,Original,6,7,5
+Water Sort,P03,Original,1,Original,6,5,5
+Water Sort,P03,Modified,2,Original,6,5,5
+Water Sort,P04,Modified,1,Modified,7,8,7
+Water Sort,P04,Original,2,Modified,6,8,5
+Water Sort,P05,Original,1,Original,6,7,6
+Water Sort,P05,Modified,2,Original,5,4,4
+Water Sort,P06,Modified,1,Modified,6,7,5
+Water Sort,P06,Original,2,Modified,6,7,5
